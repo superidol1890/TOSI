@@ -1,0 +1,27 @@
+using MiraAPI.GameOptions;
+using MiraAPI.Modifiers;
+using MiraAPI.Modifiers.Types;
+using MiraAPI.Utilities;
+using TownOfSuperIdol.Options.Modifiers;
+
+namespace TownOfSuperIdol.Modifiers;
+
+public class Captain : GameModifier
+{
+    public override string ModifierName => "Captain";
+
+    public override int GetAmountPerGame()
+    {
+        return 1;
+    }
+
+    public override int GetAssignmentChance()
+    {
+        return (int)OptionGroupSingleton<CaptainOptions>.Instance.CaptainChance;
+    }
+
+    public override void OnDeath(DeathReason reason)
+    {
+        PlayerControl.LocalPlayer.RpcRemoveModifier<Captain>();
+    }
+}

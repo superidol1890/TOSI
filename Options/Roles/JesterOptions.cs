@@ -1,0 +1,16 @@
+using TownOfSuperIdol.Roles.Neutral;
+using MiraAPI.GameOptions;
+using System;
+using MiraAPI.GameOptions.OptionTypes;
+using UnityEngine;
+
+namespace TownOfSuperIdol.Options.Roles;
+
+public class JesterOptions : AbstractOptionGroup<Jester>
+{ 
+    public override string GroupName => "Jester";
+    public override Color GroupColor => new Color32(236, 98, 165, byte.MaxValue);
+
+    public ModdedToggleOption JesterCanVent { get; } = new("Jester Can Vent", false);
+    public ModdedToggleOption JesterHasImpVision { get; } = new("Has Impostor vision", true);
+}
