@@ -10,7 +10,7 @@ using Reactor.Utilities;
 
 namespace TownOfSuperIdol;
 
-[BepInAutoPlugin("TownOfSuperIdol", "TownOfSuperIdol", "1.0.0")]
+[BepInAutoPlugin("com.superidol.townofsuperidol")]
 [BepInProcess("Among Us.exe")]
 [BepInDependency(ReactorPlugin.Id)]
 [ReactorModFlags(ModFlags.RequireOnAllClients)]
